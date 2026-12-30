@@ -1,0 +1,13 @@
+# Virtual environment & secrets
+.venv/
+.env
+.env.*
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS / editor clutter
+.DS_Store
